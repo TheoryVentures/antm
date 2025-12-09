@@ -243,4 +243,16 @@ See `sample_submission.csv` for an up-to-date template.
 
 ---
 
+## How to Cite
+
+If you use this benchmark in your research, please cite:
+
+> Bischof, Bryan, Mischa Lamoureux, Adam Conway, and Panth Bhavsar. *America's Next Top Modeler: AI Agent Evaluation for Business Intelligence Questions Across Multimodal Data.* November, 2025.
+
+**Repository:** [github.com/TheoryVentures/antm](https://github.com/TheoryVentures/antm)
+
+Preprint forthcoming.
+
+---
+
 *Built by Theory Ventures*
